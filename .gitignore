@@ -16,3 +16,7 @@ Thumbs.db
 *.pem
 .env
 .env.*
+
+# 本地工具缓存与命令日志（非作品内容）
+.cache/
+.slidep/
