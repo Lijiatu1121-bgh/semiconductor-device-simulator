@@ -1,0 +1,70 @@
+<Slide style={{ padding: 60, background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'row' }}>
+
+  <Box style={{ width: 720, height: 600, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+
+    <Box style={{ display: 'flex', flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', letterSpacing: 1.5, fontWeight: 600 }}>
+        2026 武汉大学数智马拉松 · 结项汇报
+      </Text>
+
+      <Box style={{ height: 40 }} />
+
+      <Text style={{ fontSize: 60, lineHeight: 1.25, fontWeight: 'bold', color: '#1A2230', letterSpacing: -0.5 }}>
+        半导体器件特性
+        <br />
+        交互式仿真台
+      </Text>
+
+      <Box style={{ height: 18 }} />
+
+      <Box style={{ width: 64, height: 3, background: '#1E4FA8' }} />
+
+      <Box style={{ height: 18 }} />
+
+      <Text style={{ fontSize: 21, color: '#4A5568', letterSpacing: 0.2 }}>
+        Semiconductor Device Characteristic Interactive Bench
+      </Text>
+
+      <Box style={{ height: 16 }} />
+
+      <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.6 }}>
+        把晶体管图示仪搬进浏览器：四类器件特性
+        <span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>可调、可视、可反算</span>
+      </Text>
+    </Box>
+
+    <Box style={{ display: 'flex', flexDirection: 'row', gap: 28, alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#8B97A8' }}>集成电路学院 · 微电子科学与工程</Text>
+      <Box style={{ width: 1, height: 14, background: '#D6DCE5' }} />
+      <Text style={{ fontSize: 15, color: '#8B97A8' }}>贲国豪</Text>
+      <Box style={{ width: 1, height: 14, background: '#D6DCE5' }} />
+      <Text style={{ fontSize: 15, color: '#8B97A8' }}>2026-12-06</Text>
+    </Box>
+
+  </Box>
+
+  <Box style={{ width: 380, height: 600, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-end' }}>
+
+    <svg width={360} height={420} viewBox='0 0 360 420'>
+      <line x1='180' y1='20' x2='180' y2='360' stroke='#D6DCE5' strokeWidth='1.5' />
+      <line x1='20' y1='300' x2='340' y2='300' stroke='#D6DCE5' strokeWidth='1.5' />
+
+      <line x1='180' y1='300' x2='180' y2='52' stroke='#C3CCD9' strokeWidth='1' strokeDasharray='4 5' />
+      <line x1='40' y1='300' x2='40' y2='60' stroke='#C3CCD9' strokeWidth='1' strokeDasharray='4 5' />
+
+      <path d='M180 300 C 214 298 232 290 244 262 C 254 236 258 176 262 104'
+            fill='none' stroke='#1E4FA8' strokeWidth='3' strokeLinecap='round' />
+
+      <path d='M180 300 L 96 302 C 78 303 66 312 58 344'
+            fill='none' stroke='#D9534F' strokeWidth='3' strokeLinecap='round' />
+
+      <circle cx='262' cy='104' r='5' fill='#1E4FA8' />
+      <circle cx='58' cy='344' r='5' fill='#D9534F' />
+
+      <line x1='262' y1='104' x2='300' y2='104' stroke='#1E4FA8' strokeWidth='1' strokeDasharray='3 4' />
+      <line x1='58' y1='344' x2='58' y2='300' stroke='#D9534F' strokeWidth='1' strokeDasharray='3 4' />
+    </svg>
+
+  </Box>
+
+</Slide>

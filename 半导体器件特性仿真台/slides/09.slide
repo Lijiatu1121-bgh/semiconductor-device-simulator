@@ -1,0 +1,71 @@
+<Slide style={{ padding: '100px 60px 60px', background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'column' }}>
+
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 72, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 60, paddingRight: 60 }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>开发迭代与缺陷修复</Text>
+    <Text style={{ fontSize: 17, color: '#B9CCEA', letterSpacing: 0.6 }}>08 · Iteration</Text>
+  </Box>
+
+  <Box style={{ display: 'flex', flexDirection: 'column', height: 560 }}>
+
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>
+      开发过程中出现三次实质性返工，全部由实际渲染验证发现，静态语法检查一个也无法捕获。
+    </Text>
+
+    <Box style={{ height: 18 }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 38, background: '#F7F9FC', paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 250, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>缺陷</Text>
+      <Text style={{ width: 290, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>表面症状</Text>
+      <Text style={{ flex: 1, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>根因与修复</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#C3CCD9' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 106, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 250, fontSize: 17, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.4 }}>求解参数未合并</Text>
+      <Text style={{ width: 290, fontSize: 16, color: '#D9534F', lineHeight: 1.45 }}>全部数据点为 NaN，曲线从未正确渲染</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>
+        ranges 中的 Vf、Vr、VceMax 未并入 build 的入参，所有坐标区间字段为 undefined；语法层面完全合法。修复：求解前合并 ranges 与参数对象。
+      </Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 106, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 250, fontSize: 17, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.4 }}>击穿提取方向错误</Text>
+      <Text style={{ width: 290, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>击穿电压恒返回空值</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>
+        点阵从最负电压扫向正偏，起点已处于击穿态，正序查找永远遇不到"电流跌破 −1 mA"的跨越点。修复：改从正偏端反向扫描。
+      </Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 106, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 250, fontSize: 17, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.4 }}>函数与参数脱节</Text>
+      <Text style={{ width: 290, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>BJT 电流全为 NaN，增益无法显示</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>
+        参数定义从 Vbe0、Is、T 改为 beta、ib0、ibStep 后，求解函数仍在读取旧字段。修复：按新参数重写函数体。
+      </Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ flex: 1 }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', borderTop: '1px solid #D6DCE5', paddingTop: 14 }}>
+      <Box style={{ width: 3, height: 46, background: '#1E4FA8', marginTop: 2 }} />
+      <Box style={{ flex: 1, marginLeft: 12, display: 'flex', flexDirection: 'column', gap: 4 }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A2230' }}>
+          单文件作品只做语法检查没有意义
+        </Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5 }}>
+          验证方式已从"静态语法检查"升级为"无头浏览器实际渲染 + 注入脚本测试"，四类器件逐页渲染确认无空值后才交付。
+        </Text>
+      </Box>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, width: 1160, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>半导体器件特性交互式仿真台 · 结项汇报</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>09 / 10</Text>
+  </Box>
+
+</Slide>

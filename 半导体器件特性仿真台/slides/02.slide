@@ -1,0 +1,89 @@
+<Slide style={{ padding: '100px 60px 60px', background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'column' }}>
+
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 72, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 60, paddingRight: 60 }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>研究背景与问题</Text>
+    <Text style={{ fontSize: 17, color: '#B9CCEA', letterSpacing: 0.6 }}>01 · Background</Text>
+  </Box>
+
+  <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', background: '#E8EFF8', borderRadius: 2 }}>
+    <Box style={{ width: 4, background: '#1E4FA8' }} />
+    <Box style={{ flex: 1, padding: '18px 24px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 14, color: '#3D7BD9', fontWeight: 600, letterSpacing: 1 }}>核心问题</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>
+        实验教学缺的不是公式，而是<span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>一个能反复试错的器件</span>
+      </Text>
+    </Box>
+  </Box>
+
+  <Box style={{ height: 24 }} />
+
+  <Box style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+
+    <Box style={{ display: 'flex', flexDirection: 'row', gap: 20 }}>
+
+      <Box style={{ width: 570, height: 165, padding: 20, border: '1px solid #D6DCE5', display: 'flex', flexDirection: 'column' }}>
+        <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+          <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1E4FA8' }}>01</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>设备受限</Text>
+        </Box>
+        <Box style={{ height: 8 }} />
+        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.55 }}>
+          晶体管图示仪数量少，一次实验只能测一两个器件。换型号要重新排队，学生没有试错的机会。
+        </Text>
+      </Box>
+
+      <Box style={{ width: 570, height: 165, padding: 20, border: '1px solid #D6DCE5', display: 'flex', flexDirection: 'column' }}>
+        <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+          <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1E4FA8' }}>02</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>参数不可见</Text>
+        </Box>
+        <Box style={{ height: 8 }} />
+        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.55 }}>
+          教材给出 V_F ≈ 0.7 V，却不说明这个值随理想因子 n、饱和电流 Is、温度 T 如何变化。学生背结论，不理解机理。
+        </Text>
+      </Box>
+
+    </Box>
+
+    <Box style={{ display: 'flex', flexDirection: 'row', gap: 20 }}>
+
+      <Box style={{ width: 570, height: 165, padding: 20, border: '1px solid #D6DCE5', display: 'flex', flexDirection: 'column' }}>
+        <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+          <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1E4FA8' }}>03</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>温度特性缺位</Text>
+        </Box>
+        <Box style={{ height: 8 }} />
+        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.55 }}>
+          加热与控温在本科实验中几乎不做，而温度特性恰恰是理解带隙基准、解释热漂移的起点。
+        </Text>
+      </Box>
+
+      <Box style={{ width: 570, height: 165, padding: 20, border: '1px solid #D6DCE5', display: 'flex', flexDirection: 'column' }}>
+        <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+          <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1E4FA8' }}>04</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>数据不会反算</Text>
+        </Box>
+        <Box style={{ height: 8 }} />
+        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.55 }}>
+          测完数据只会描点，不会从曲线反算器件参数，也就判断不出自己测得的 0.65 V 是否合理。
+        </Text>
+      </Box>
+
+    </Box>
+
+  </Box>
+
+  <Box style={{ flex: 1 }} />
+
+  <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #D6DCE5', paddingTop: 14 }}>
+    <Text style={{ fontSize: 19, color: '#1A2230' }}>
+      四条痛点指向同一个缺口：<span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>器件特性只能看一次，不能反复调、不能反算、不能改温度</span>
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, width: 1160, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>半导体器件特性交互式仿真台 · 结项汇报</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>02 / 10</Text>
+  </Box>
+
+</Slide>

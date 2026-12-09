@@ -1,0 +1,71 @@
+<Slide style={{ padding: '100px 60px 60px', background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'column' }}>
+
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 72, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 60, paddingRight: 60 }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>AI 使用方式与人工边界</Text>
+    <Text style={{ fontSize: 17, color: '#B9CCEA', letterSpacing: 0.6 }}>07 · AI Usage</Text>
+  </Box>
+
+  <Box style={{ display: 'flex', flexDirection: 'column', height: 560 }}>
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 38, background: '#F7F9FC', paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 170, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>环节</Text>
+      <Text style={{ width: 470, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>AI 承担</Text>
+      <Text style={{ flex: 1, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>人工判断</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#C3CCD9' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 170, fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>物理模型建立</Text>
+      <Text style={{ width: 470, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>起草 Shockley 方程、平方律模型、厄利效应表达式</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}>选定简化程度，判断哪些二阶效应值得纳入</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 170, fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>代码生成</Text>
+      <Text style={{ width: 470, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>生成绘图引擎、交互逻辑、报告模板与解读句式</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}>确定零依赖单文件架构，审查数值稳健性与边界处理</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 170, fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>缺陷定位</Text>
+      <Text style={{ width: 470, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>提出可能的失效点与排查方向</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}>用无头浏览器实测复现，确认三个真实缺陷并逐一验证修复</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 170, fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>参数标定</Text>
+      <Text style={{ width: 470, fontSize: 16, color: '#D9534F', lineHeight: 1.45 }}>未采用 —— AI 给出的初值使 V_F 偏离真实值 80% 以上</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}>手工反算 Is = 2×10⁻⁹、n = 1.9，使 V_F 落回 0.65 V</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 84, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 170, fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>内容表述</Text>
+      <Text style={{ width: 470, fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>起草物理解读的句式与结构</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}>核对数值与机理的对应关系是否成立，剔除编造的因果</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ flex: 1 }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', background: '#E8EFF8', alignItems: 'stretch' }}>
+      <Box style={{ width: 4, background: '#1E4FA8' }} />
+      <Box style={{ flex: 1, padding: '14px 18px' }}>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.6 }}>
+          AI 在"写代码"上效率极高，在"<span style={{ fontWeight: 'bold' }}>这个数值对不对</span>"上不可靠。
+          因此作品把可复现、可证伪的物理量交给本地计算，只把带解释性的问题交给模型——这条分工线本身就是作品的设计原则。
+        </Text>
+      </Box>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, width: 1160, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>半导体器件特性交互式仿真台 · 结项汇报</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>08 / 10</Text>
+  </Box>
+
+</Slide>

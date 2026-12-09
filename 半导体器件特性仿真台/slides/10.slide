@@ -1,0 +1,103 @@
+<Slide style={{ padding: '100px 60px 60px', background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'column' }}>
+
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 72, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 60, paddingRight: 60 }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>结论与展望</Text>
+    <Text style={{ fontSize: 17, color: '#B9CCEA', letterSpacing: 0.6 }}>09 · Conclusion</Text>
+  </Box>
+
+  <Box style={{ display: 'flex', flexDirection: 'row', gap: 48, height: 560 }}>
+
+    <Box style={{ width: 640, display: 'flex', flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 600, letterSpacing: 1 }}>三条结论</Text>
+      <Box style={{ height: 16 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
+
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>01</Text>
+          <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>可交互，替代设备依赖</Text>
+            <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+              四类器件随时切换，21 组真实型号一键载入，不必排队等图示仪，也不必为换型号重新搭电路。
+            </Text>
+          </Box>
+        </Box>
+
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>02</Text>
+          <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>可反算，参数不再是黑箱</Text>
+            <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+              从曲线反算导通压降、动态电阻、增益、厄利电压、跨导、温度系数、击穿电压共 8 类物理量，每一处偏差都能给出物理解释。
+            </Text>
+          </Box>
+        </Box>
+
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 14 }}>
+          <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>03</Text>
+          <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>零依赖，任何机器都能验证</Text>
+            <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+              单文件 HTML，无需安装环境、无需联网、无后端服务，答辩现场打开即用，评审可自行复核每一个数字。
+            </Text>
+          </Box>
+        </Box>
+
+      </Box>
+    </Box>
+
+    <Box style={{ width: 2, background: '#E5E7EB' }} />
+
+    <Box style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 600, letterSpacing: 1 }}>局限</Text>
+      <Box style={{ height: 14 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 10 }}>
+          <Text style={{ fontSize: 16, color: '#8B97A8', marginTop: 1 }}>—</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            模型为教学级简化，未纳入自热效应、高频寄生与噪声，不适用于器件设计仿真。
+          </Text>
+        </Box>
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 10 }}>
+          <Text style={{ fontSize: 16, color: '#8B97A8', marginTop: 1 }}>—</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            预设参数取自手册典型值，个体器件的批次差异未覆盖，不能替代实测。
+          </Text>
+        </Box>
+      </Box>
+
+      <Box style={{ height: 34 }} />
+
+      <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 600, letterSpacing: 1 }}>后续方向</Text>
+      <Box style={{ height: 14 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 10 }}>
+          <Text style={{ fontSize: 16, color: '#1E4FA8', fontWeight: 'bold', marginTop: 1 }}>→</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            补充 BJT 频率特性，从 f_T 与 C_π 反算特征频率。
+          </Text>
+        </Box>
+        <Box style={{ display: 'flex', flexDirection: 'row', gap: 10 }}>
+          <Text style={{ fontSize: 16, color: '#1E4FA8', fontWeight: 'bold', marginTop: 1 }}>→</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            补充 MOSFET 亚阈值区，观察指数律与亚阈值摆幅。
+          </Text>
+        </Box>
+      </Box>
+
+      <Box style={{ flex: 1 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 6, background: '#E8EFF8', padding: '14px 16px' }}>
+        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1A2230' }}>可交付物</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.55 }}>
+          源码（单文件 HTML）· 作品说明 · 实验报告导出模板 · 平台接入诊断工具
+        </Text>
+      </Box>
+
+    </Box>
+
+  </Box>
+
+</Slide>

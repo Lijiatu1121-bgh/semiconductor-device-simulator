@@ -1,0 +1,112 @@
+<Slide style={{ padding: '100px 60px 60px', background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'column' }}>
+
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 72, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 60, paddingRight: 60 }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>双视角设计与交付物</Text>
+    <Text style={{ fontSize: 17, color: '#B9CCEA', letterSpacing: 0.6 }}>05 · Design</Text>
+  </Box>
+
+  <Box style={{ display: 'flex', flexDirection: 'row', gap: 44, height: 560 }}>
+
+    <Box style={{ width: 560, display: 'flex', flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 600, letterSpacing: 1 }}>为什么必须分成两个视角</Text>
+      <Box style={{ height: 10 }} />
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>
+        导通压降在 0.6 V 量级，击穿电压在 60 V 量级，相差两个数量级，同一坐标系无法同时呈现。
+      </Text>
+
+      <Box style={{ height: 16 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', border: '1px solid #E5E7EB', padding: 12 }}>
+        <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1E4FA8' }}>正向特性 · 导通压降</Text>
+        <Box style={{ height: 6 }} />
+        <svg width={512} height={128} viewBox='0 0 512 130'>
+          <line x1='44' y1='102' x2='496' y2='102' stroke='#D6DCE5' strokeWidth='1.2' />
+          <line x1='44' y1='12' x2='44' y2='102' stroke='#D6DCE5' strokeWidth='1.2' />
+          <path d='M44 102 C 180 100 250 97 300 87 C 340 76 366 50 382 21'
+                fill='none' stroke='#1E4FA8' strokeWidth='2.6' strokeLinecap='round' />
+          <line x1='300' y1='87' x2='300' y2='102' stroke='#1E4FA8' strokeWidth='1' strokeDasharray='3 4' />
+          <line x1='44' y1='87' x2='300' y2='87' stroke='#1E4FA8' strokeWidth='1' strokeDasharray='3 4' />
+          <circle cx='300' cy='87' r='4.5' fill='#1E4FA8' />
+        </svg>
+        <Box style={{ height: 4 }} />
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>横轴 0 → 1.2 V，纵轴取对数 · 标注点为 1 mA 工作点</Text>
+      </Box>
+
+      <Box style={{ height: 18 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', border: '1px solid #E5E7EB', padding: 12 }}>
+        <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#D9534F' }}>反向特性 · 击穿</Text>
+        <Box style={{ height: 6 }} />
+        <svg width={512} height={128} viewBox='0 0 512 130'>
+          <line x1='44' y1='102' x2='496' y2='102' stroke='#D6DCE5' strokeWidth='1.2' />
+          <line x1='44' y1='12' x2='44' y2='102' stroke='#D6DCE5' strokeWidth='1.2' />
+          <path d='M300 104 L 96 104 C 78 104 62 106 52 109'
+                fill='none' stroke='#D9534F' strokeWidth='2.6' strokeLinecap='round' />
+          <path d='M52 109 C 44 114 40 97 36 64'
+                fill='none' stroke='#D9534F' strokeWidth='2.6' strokeLinecap='round' />
+          <line x1='36' y1='64' x2='36' y2='102' stroke='#D9534F' strokeWidth='1' strokeDasharray='3 4' />
+          <line x1='44' y1='64' x2='36' y2='64' stroke='#D9534F' strokeWidth='1' strokeDasharray='3 4' />
+          <circle cx='36' cy='64' r='4.5' fill='#D9534F' />
+        </svg>
+        <Box style={{ height: 4 }} />
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>横轴 0 → −64 V · 击穿后电流急剧上升，由外部电阻限流</Text>
+      </Box>
+
+    </Box>
+
+    <Box style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 600, letterSpacing: 1 }}>同时提供的三项交付能力</Text>
+      <Box style={{ height: 16 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'column', gap: 26 }}>
+
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <Box style={{ display: 'flex', flexDirection: 'row', gap: 10, alignItems: 'baseline' }}>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>01</Text>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>21 组真实型号预设</Text>
+          </Box>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            1N4148、1N4007、1N5819、红蓝 LED；2N3904、2N2222、S8050；小信号与功率级 NMOS。参数取自数据手册典型值。
+          </Text>
+        </Box>
+
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <Box style={{ display: 'flex', flexDirection: 'row', gap: 10, alignItems: 'baseline' }}>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>02</Text>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>实测数据叠加</Text>
+          </Box>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            手工录入实验测点，以橙色散点覆盖在理论曲线上，直接看出模型与实测的偏差在哪一段。
+          </Text>
+        </Box>
+
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <Box style={{ display: 'flex', flexDirection: 'row', gap: 10, alignItems: 'baseline' }}>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1E4FA8' }}>03</Text>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#1A2230' }}>一键实验报告</Text>
+          </Box>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>
+            自包含 HTML，曲线图以 base64 内嵌，含参数表、提取结果与解读，A4 打印样式可直接存 PDF。
+          </Text>
+        </Box>
+
+      </Box>
+
+      <Box style={{ flex: 1 }} />
+
+      <Box style={{ display: 'flex', flexDirection: 'row', borderTop: '1px solid #D6DCE5', paddingTop: 14 }}>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}>
+          预设库解决<span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>可信度</span>，报告导出解决<span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>交付物</span>——工具只给人看，作品能产出东西。
+        </Text>
+      </Box>
+
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, width: 1160, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>半导体器件特性交互式仿真台 · 结项汇报</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>06 / 10</Text>
+  </Box>
+
+</Slide>

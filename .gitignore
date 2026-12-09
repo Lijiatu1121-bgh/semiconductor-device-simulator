@@ -1,0 +1,18 @@
+# 工作区元数据与记忆日志（含内部记录，不对外）
+.workbuddy/
+
+# 教程视频、临时与缓存文件（非作品内容）
+*.mp4
+*.log
+*.tmp
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+~$*
+
+# 任何可能的凭证文件（防止误提交 API Key）
+*.key
+*.pem
+.env
+.env.*

@@ -1,0 +1,115 @@
+<Slide style={{ padding: '100px 60px 60px', background: '#FFFFFF', fontFamily: '"Source Han Sans SC", "Source Han Sans", "Microsoft YaHei", sans-serif', display: 'flex', flexDirection: 'column' }}>
+
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 72, background: '#1E4FA8', display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 60, paddingRight: 60 }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>验证结果</Text>
+    <Text style={{ fontSize: 17, color: '#B9CCEA', letterSpacing: 0.6 }}>06 · Validation</Text>
+  </Box>
+
+  <Box style={{ display: 'flex', flexDirection: 'row', height: 128 }}>
+
+    <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline' }}>
+        <Text style={{ fontSize: 66, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: -1.5 }}>0.649</Text>
+        <Text style={{ fontSize: 22, color: '#1E4FA8', marginLeft: 6 }}>V</Text>
+      </Box>
+      <Text style={{ fontSize: 15, color: '#8B97A8', marginTop: 2 }}>V_F @1mA · 真实硅管 0.65 V</Text>
+    </Box>
+
+    <Box style={{ width: 1, background: '#E5E7EB', marginTop: 26, marginBottom: 26 }} />
+
+    <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingLeft: 32 }}>
+      <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline' }}>
+        <Text style={{ fontSize: 66, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: -1.5 }}>128</Text>
+        <Text style={{ fontSize: 22, color: '#1E4FA8', marginLeft: 6 }}>倍</Text>
+      </Box>
+      <Text style={{ fontSize: 15, color: '#8B97A8', marginTop: 2 }}>BJT 实际电流增益 · 设定 β = 120</Text>
+    </Box>
+
+    <Box style={{ width: 1, background: '#E5E7EB', marginTop: 26, marginBottom: 26 }} />
+
+    <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingLeft: 32 }}>
+      <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'baseline' }}>
+        <Text style={{ fontSize: 66, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: -1.5 }}>61.55</Text>
+        <Text style={{ fontSize: 22, color: '#1E4FA8', marginLeft: 6 }}>V</Text>
+      </Box>
+      <Text style={{ fontSize: 15, color: '#8B97A8', marginTop: 2 }}>击穿电压（1 mA 判据）· 设定 60 V</Text>
+    </Box>
+
+  </Box>
+
+  <Box style={{ height: 22 }} />
+
+  <Box style={{ display: 'flex', flexDirection: 'column' }}>
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 38, background: '#F7F9FC', paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>验证项</Text>
+      <Text style={{ width: 200, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>提取值</Text>
+      <Text style={{ width: 300, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>参考 / 设定值</Text>
+      <Text style={{ flex: 1, fontSize: 15, fontWeight: 'bold', color: '#1A2230' }}>偏差</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#C3CCD9' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 50, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 16, color: '#1A2230' }}>导通压降 V_F @1mA</Text>
+      <Text style={{ width: 200, fontSize: 16, color: '#1A2230', fontWeight: 600 }}>0.649 V</Text>
+      <Text style={{ width: 300, fontSize: 16, color: '#4A5568' }}>0.65 V（真实硅管）</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#1E4FA8', fontWeight: 600 }}>小于 1%</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 50, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 16, color: '#1A2230' }}>BJT 实际电流增益</Text>
+      <Text style={{ width: 200, fontSize: 16, color: '#1A2230', fontWeight: 600 }}>128</Text>
+      <Text style={{ width: 300, fontSize: 16, color: '#4A5568' }}>120（设定 β）</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568' }}>+6.7%，厄利效应所致</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 50, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 16, color: '#1A2230' }}>厄利电压 V_A（外推）</Text>
+      <Text style={{ width: 200, fontSize: 16, color: '#1A2230', fontWeight: 600 }}>85 V</Text>
+      <Text style={{ width: 300, fontSize: 16, color: '#4A5568' }}>80 V（设定值）</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568' }}>+6.3%</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 50, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 16, color: '#1A2230' }}>MOSFET 跨导 g_m</Text>
+      <Text style={{ width: 200, fontSize: 16, color: '#1A2230', fontWeight: 600 }}>1.24 mA/V</Text>
+      <Text style={{ width: 300, fontSize: 16, color: '#4A5568' }}>1.14 mA/V（g_m = k·V_ov）</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#D9534F', fontWeight: 600 }}>+8.8%，λ 修正所致</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 50, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 16, color: '#1A2230' }}>温度系数</Text>
+      <Text style={{ width: 200, fontSize: 16, color: '#1A2230', fontWeight: 600 }}>−1.50 mV/℃</Text>
+      <Text style={{ width: 300, fontSize: 16, color: '#4A5568' }}>−2 mV/℃（教科书典型值）</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568' }}>同量级</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+    <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', height: 50, paddingLeft: 14, paddingRight: 14 }}>
+      <Text style={{ width: 320, fontSize: 16, color: '#1A2230' }}>反向击穿电压</Text>
+      <Text style={{ width: 200, fontSize: 16, color: '#1A2230', fontWeight: 600 }}>61.55 V</Text>
+      <Text style={{ width: 300, fontSize: 16, color: '#4A5568' }}>60 V（设定值）</Text>
+      <Text style={{ flex: 1, fontSize: 16, color: '#4A5568' }}>+2.6%，V_BR 5–200 V 全区间稳定</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#E5E7EB' }} />
+
+  </Box>
+
+  <Box style={{ flex: 1 }} />
+
+  <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #D6DCE5', paddingTop: 12 }}>
+    <Text style={{ fontSize: 16, color: '#1A2230' }}>
+      所有偏差均可解释：厄利效应抬升增益、沟道长度调制抬升跨导、1 mA 判据使击穿电压略高于定义值。<span style={{ color: '#8B97A8' }}>验证方式为无头浏览器实际渲染 + 注入脚本测试，非静态语法检查。</span>
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, width: 1160, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>半导体器件特性交互式仿真台 · 结项汇报</Text>
+    <Text style={{ fontSize: 14, color: '#8B97A8' }}>07 / 10</Text>
+  </Box>
+
+</Slide>
