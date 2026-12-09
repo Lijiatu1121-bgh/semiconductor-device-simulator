@@ -7,7 +7,7 @@
 
 双击 `index.html` 即可运行。**无需安装、无需联网、无需 API Key、无需构建步骤。**
 
-也可以用 GitHub Pages 在线访问（见 `GitHub建仓库流程.md` 第 7 步）。
+也可以在线体验：<https://Lijiatu1121-bgh.github.io/semiconductor-device-simulator/>
 
 ## 它解决什么问题
 
@@ -58,8 +58,6 @@ README.md                             仓库说明
   └── slides/                        PPT 各页 DSL 源文件
 源码_半导体器件特性仿真台.zip        源码打包（index.html + 说明）
 ```
-
-> 本地另设 `_内部/` 存放过程文档、诊断脚本与教程视频，已在 `.gitignore` 中排除，不进入公开仓库。
 
 ## 许可
 
